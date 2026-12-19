@@ -1,12 +1,12 @@
 [project]
-name = "pt"
-version = "1.1.0a1"
+name = "printools"
+version = "1.3.0"
 description = "RGB/ANSI style utilities for terminal output"
 readme = "README.md"
 requires-python = ">=3.7"
 license = {text = "MIT"}
 authors = [
-    { name="vorVPitone77", email="dergas310@gmail.com" }
+    { name="scantyard", email="dergas310@gmail.com" }
 ]
 
 [build-system]

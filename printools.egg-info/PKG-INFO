@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: printools
+Version: 1.3.0
+Summary: RGB/ANSI style utilities for terminal output
+Author-email: scantyard <dergas310@gmail.com>
+License: MIT
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+
+# PRINTOOLS
+
+RGB/ANSI style utilities for terminal output
+
+made by scantyard
+
+###### P.S: *not all styles may work on your terminal*
+

@@ -1,4 +1,6 @@
-# PRINTOOL
+# PRINTOOLS
+
+RGB/ANSI style utilities for terminal output
 
 made by scantyard
 
